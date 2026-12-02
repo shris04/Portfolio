@@ -1,0 +1,411 @@
+<!DOCTYPE HTML>
+<!--
+	Spectral by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+
+<head>
+    <title>Smart Walker - Shristhi Pant</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <noscript>
+        <link rel="stylesheet" href="assets/css/noscript.css" />
+    </noscript>
+    <style>
+        /* Override Global Styles for CoreAxis Aesthetic */
+        body,
+        #page-wrapper {
+            background-color: #000000 !important;
+            /* Black Background */
+            color: #ffffff !important;
+        }
+
+        /* Typography Overrides for Project Content Only */
+        .project-container h1,
+        .project-container h2,
+        .project-container h3,
+        .project-container h4,
+        .project-container h5,
+        .project-container h6 {
+            color: #ffffff !important;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .project-container p,
+        .project-container li {
+            color: #ffffff !important;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 0.9em;
+            line-height: 1.6;
+        }
+
+        /* Header / Nav Adjustments */
+        #header {
+            background-color: #737373;
+            box-shadow: none;
+        }
+
+        #menu {
+            background-color: #737373 !important;
+        }
+
+        #header h1 a {
+            color: #ffffff !important;
+        }
+
+        .menuToggle span {
+            color: #ffffff !important;
+        }
+
+        #nav>ul>li>a.menuToggle:after {
+            filter: invert(0);
+            /* Make hamburger icon white */
+        }
+
+        /* Layout Container */
+        .project-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 6em 2em;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 4em;
+        }
+
+        .hero-title {
+            font-size: 3em;
+            font-weight: 800;
+            margin-bottom: 0.5em;
+            border-bottom: 2px solid #737373;
+            /* Gray Accent */
+            padding-bottom: 0.2em;
+        }
+
+        .hero-content {
+            display: flex;
+            gap: 2em;
+            align-items: center;
+        }
+
+        .hero-image {
+            width: 60%;
+            border-radius: 4px;
+            box-shadow: 10px 10px 0px #737373;
+            /* Gray Shadow Block */
+        }
+
+        /* Info Bar (Black Boxes like Image 2) */
+        .info-bar {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1em;
+            margin-top: 2em;
+        }
+
+        .info-box {
+            background-color: #737373;
+            color: #ffffff !important;
+            padding: 1em;
+            font-size: 0.8em;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .info-box span.label {
+            color: #000000;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.7em;
+            margin-bottom: 0.5em;
+        }
+
+        /* Grid Sections */
+        .grid-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4em;
+            margin-bottom: 4em;
+            padding: 2em;
+            border: 2px solid #ffffff;
+        }
+
+        .section-header {
+            grid-column: 1 / -1;
+            font-size: 1.5em;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 0.5em;
+            margin-bottom: 1em;
+        }
+
+        .section-header::before {
+            content: '';
+            display: block;
+            width: 15px;
+            height: 15px;
+            background-color: #737373;
+            border-radius: 50%;
+        }
+
+        /* Evidence & Prototype Styles */
+        .full-width-section {
+            margin-bottom: 4em;
+        }
+
+        .full-width-section h3 {
+            border-bottom: 2px solid #737373;
+            display: inline-block;
+            margin-bottom: 1em;
+        }
+
+        .evidence-grid,
+        .prototype-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2em;
+        }
+
+        .evidence-item,
+        .prototype-item {
+            background: #1a1a1a;
+            padding: 1em;
+            border: 1px solid #ffffff;
+        }
+
+        .prototype-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .evidence-item img,
+        .evidence-item video,
+        .prototype-item img,
+        .prototype-item video {
+            width: 100%;
+            aspect-ratio: 1;
+            height: auto;
+            object-fit: contain;
+            background: #1a1a1a;
+            border: 1px solid #333;
+        }
+
+        .evidence-item p,
+        .prototype-item p {
+            margin-top: 1.5em;
+            /* Bring caption down slightly */
+        }
+
+        /* Document Buttons */
+        .pdf-button-group {
+            display: flex;
+            justify-content: center;
+            gap: 1em;
+            flex-wrap: wrap;
+            margin-top: 4em;
+        }
+
+        .pdf-button-group .pdf-button {
+            margin: 0;
+        }
+
+        /* Footer Button */
+        .pdf-button {
+            display: block;
+            width: fit-content;
+            margin: 4em auto 0;
+            /* Centered and pushed down */
+            text-align: center;
+            border: 2px solid #737373;
+            color: #737373 !important;
+            padding: 0.8em 2em;
+            /* Smaller padding */
+            font-weight: bold;
+            text-transform: uppercase;
+            text-decoration: none;
+            transition: all 0.3s;
+            opacity: 0.7;
+        }
+
+        .pdf-button:hover {
+            background-color: #737373;
+            color: #ffffff !important;
+            opacity: 1;
+        }
+
+        /* Mobile Responsive */
+        @media screen and (max-width: 980px) {
+            .hero-content {
+                flex-direction: column;
+            }
+
+            .hero-image {
+                width: 100%;
+            }
+
+            .info-bar {
+                grid-template-columns: 1fr;
+            }
+
+            .grid-section {
+                grid-template-columns: 1fr;
+                gap: 2em;
+            }
+
+            .evidence-grid,
+            .prototype-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body class="is-preload">
+
+    <div id="page-wrapper">
+
+        <!-- Header -->
+        <header id="header">
+            <h1><a href="index.html">Shristhi Pant</a></h1>
+            <nav id="nav">
+                <ul>
+                    <li class="special">
+                        <a href="#menu" class="menuToggle"><span>Menu</span></a>
+                        <div id="menu">
+                            <ul>
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="index.html#two">About Me</a></li>
+                                <li><a href="index.html#one">Skills</a></li>
+                                <li><a href="index.html#three">Projects</a></li>
+                                <li><a href="#cta">Contact Me</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Main Content -->
+        <article id="main">
+            <div class="project-container">
+
+                <!-- Hero Section -->
+                <div class="hero-section">
+                    <h1 class="hero-title">Smart Walker</h1>
+                    <div class="hero-content">
+                        <div style="flex: 1;">
+                            <p>A smart mobility aid with sit-to-stand assistance and health-tracking functionality.</p>
+                        </div>
+                        <img src="images/walker_logo.png" alt="Smart Walker" class="hero-image" />
+                    </div>
+
+                    <!-- Info Bar (From Image 2 Layout) -->
+                    <div class="info-bar">
+                        <div class="info-box">
+                            <span class="label">Goal</span>
+                            <span>Enhance user safety, confidence, and independence through proactive mobility assistance, while reducing the stigma associated with traditional assistive devices.</span>
+                        </div>
+                        <div class="info-box">
+                            <span class="label">Software</span>
+                            <span>Arduino IDE (C/C++), ESP32 firmware, SolidWorks</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Problem / Requirements (Image 2 Section 1) -->
+                <div class="grid-section">
+                    <div>
+                        <div class="section-header">The Problem</div>
+                        <p>Older adults and individuals with mobility impairments often struggle with everyday activities such as walking, maintaining balance, and transitioning from sitting to standing. Traditional walkers provide passive support but lack the ability to actively respond to instability or changing user needs. Existing smart walkers are often expensive, bulky, and complex, creating barriers to adoption and independent mobility.</p>
+                    </div>
+                    <div>
+                        <div class="section-header">Key Requirements</div>
+                        <ul>
+                            <li>Real-time instability detection and fall prevention</li>
+                            <li>Controlled sit-to-stand assistance</li>
+                            <li>Motorized mobility with fail-safe braking</li>
+                            <li>Ergonomic, adjustable, and intuitive design</li>
+                            <li>Lightweight, compact, and affordable construction</li>
+                            <li>Preservation of user independence and control</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- The Prototype (Image 2 Section 3) -->
+                <div class="full-width-section">
+                    <h3>The Prototype</h3>
+                    <div class="prototype-grid">
+                        <div class="prototype-item">
+                            <img src="images/SP_concept.png" alt="Stroll Patrol concept" />
+                            <p>Initial Stroll Patrol concept, mimicking a helping hand for the sit to stand feature.</p>
+                        </div>
+                        <div class="prototype-item">
+                            <img src="images/SP_initial_cad.png" alt="Stroll Patrol initial CAD" />
+                            <p>Initial mechanical CAD design of a collapsible X-frame design.</p>
+                        </div>
+                        <div class="prototype-item">
+                            <img src="images/SP_finalCAD.png" alt="Stroll Patrol final CAD" />
+                            <p>Final isometric view of the smart walker CAD assembly.</p>
+                        </div>
+                        <div class="prototype-item">
+                            <img src="images/SP_finalsideCAD.png" alt="Stroll Patrol final side CAD" />
+                            <p>Final side-view smart walker CAD assembly.</p>
+                        </div>
+                        <div class="prototype-item">
+                            <img src="images/SP_force_dis.png" alt="Stroll Patrol force distribution" />
+                            <p>Simulated force distribution analysis for sensor-based fall detection.</p>
+                        </div>
+                        <div class="prototype-item">
+                            <img src="images/SP_STS_Forces.png" alt="Stroll Patrol sit-to-stand forces" />
+                            <p>Simulated grip force analysis during actuator-assisted sit-to-stand transitions.</p>
+                        </div>
+                        <div class="prototype-item">
+                            <img src="images/SP_prototype.png" alt="Stroll Patrol physical prototype" />
+                            <p>Fabricated and assembled smart walker with integrated electromechanical systems.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Document Buttons -->
+                <div class="pdf-button-group">
+                    <a href="documents/Stroll Patrol Design Report.pdf" class="pdf-button" target="_blank" rel="noopener noreferrer">PDF of Design Report</a>
+                    <a href="documents/Stroll Patrol Info.pdf" class="pdf-button" target="_blank" rel="noopener noreferrer">Stroll Patrol Info</a>
+                </div>
+
+            </div>
+        </article>
+
+        <!-- Footer -->
+        <footer id="footer" style="background-color: transparent; color: #ffffff;">
+            <ul class="icons">
+                <li><a href="https://www.linkedin.com/in/shristhi-pant" class="icon brands fa-linkedin-in" style="color: #ffffff;"><span class="label">LinkedIn</span></a></li>
+            </ul>
+            <ul class="copyright" style="color: #cccccc;">
+                <li>SHRISTHI PANT | NYU 2026</li>
+            </ul>
+        </footer>
+
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/jquery.scrollex.min.js"></script>
+    <script src="assets/js/jquery.scrolly.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
